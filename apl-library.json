@@ -1,0 +1,20 @@
+{
+  "name": "nzpy",
+  "package": "nzpy",
+  "version": "1.0.0",
+  "title": "مكتبة nzpy للغة APL",
+  "description": "مكتبة nzpy للغة APL. كلمات عربية للغة APL تلف حزمة nzpy.",
+  "entry": "nzpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nzpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nzpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nzpy"
+}
