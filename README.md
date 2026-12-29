@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة nzpy للغة APL
 
 مكتبة nzpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nzpy`.
